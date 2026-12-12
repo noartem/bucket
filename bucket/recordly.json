@@ -1,12 +1,12 @@
 {
-    "version": "1.4.0",
+    "version": "2.0.0",
     "description": "Open-source screen recorder with auto-zoom, animated cursors, and a timeline editor for polished demo videos.",
     "homepage": "https://recordly.dev/",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/webadderallorg/Recordly/releases/download/v1.4.0/Recordly-windows-x64.exe#/dl.7z",
-            "hash": "sha512:5db9eece1ad1e396457021155766f731d0c504df6205c4856df006c2f84df57beea6b421e41fc4450266ec82ad539fefe5d30b88482f9178b218c433d01896de"
+            "url": "https://github.com/webadderallorg/Recordly/releases/download/v2.0.0/Recordly-windows-x64.exe#/dl.7z",
+            "hash": "sha512:4e60375af4b0afa31d6f0c535633c39b6ebf2a8dd7d3a227d8c4daf9a93d358c3d08f8553ad42008850efe3712a0708a1378cd003a40d07d3a289d891e868f02"
         }
     },
     "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Removal",
